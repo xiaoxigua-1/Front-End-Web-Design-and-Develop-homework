@@ -3,10 +3,10 @@ name: Deploy to Vercel
 on:
   push:
     branches:
-      - main
+      - snake-game
   pull_request:
     branches:
-      - main
+      - snake-game
 
 jobs:
   deploy:
